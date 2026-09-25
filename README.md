@@ -18,9 +18,12 @@ A server-rendered online shop built with PHP. It contains storefront pages, prod
 
 ## Run Locally
 
-1. Create a MySQL database and import the project schema if one is provided with your local copy.
-2. Update the database connection settings under `includes/` or `functions/`.
-3. Serve the repository with Apache through XAMPP, WAMP, or a similar PHP environment.
-4. Open the configured local URL in a browser.
+1. Install XAMPP, WAMP, or another environment that provides Apache, PHP, and MySQL.
+2. Start Apache and MySQL.
+3. Copy or clone this repository into the server's web root, for example `C:\xampp\htdocs\project-web-ecommerce`.
+4. Create a MySQL database named `ecom_store`.
+5. Import the application's MySQL schema and starter data into `ecom_store`. A schema dump is not currently included in this repository, so it must be obtained or recreated before the storefront can work.
+6. Update the development database connection in `includes/db.php` and `functions/functions.php` if your host, username, password, or database name differs.
+7. Open `http://localhost/project-web-ecommerce/` in a browser. The administration area is under `/admin_area/`.
 
 Use sandbox credentials when testing payments, and keep database and payment secrets outside the repository.
